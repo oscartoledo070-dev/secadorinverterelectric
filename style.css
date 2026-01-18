@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+
+body { font-family: 'Inter', sans-serif; }
+
+.menu-item {
+    display: block;
+    padding: 12px 15px;
+    border-radius: 10px;
+    color: #94a3b8;
+    transition: all 0.3s ease;
+    font-weight: 600;
+    font-size: 0.8rem;
+    text-transform: uppercase;
+}
+
+.menu-item:hover {
+    background-color: #1e293b;
+    color: white;
+}
+
+.menu-item.active {
+    background-color: #6366f1;
+    color: white;
+    box-shadow: 0 4px 12px rgba(99, 102, 241, 0.3);
+}
+
+.row-alarme {
+    background-color: #fee2e2 !important;
+    animation: alertPulse 1.5s infinite;
+}
+
+@keyframes alertPulse {
+    0% { background-color: #fee2e2; }
+    50% { background-color: #fecaca; }
+    100% { background-color: #fee2e2; }
+}
